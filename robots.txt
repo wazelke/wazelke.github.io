@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://wazelke.github.io/wazelke/sitemap.txt
